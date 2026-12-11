@@ -47,4 +47,3 @@
 - Completar la tabla conjunta con las zonas de Valencia, Madrid y Sevilla cuando estén replicadas en Oviedo.
 - Subir las capturas de la P6 y hacer el commit «Pràctica 6. DESPLEGAMENT DEL SERVEI DNS I RÈPLICA DE ZONES».
 - Actualizar el documento general del proyecto con el esquema DNS y el direccionamiento.
--
