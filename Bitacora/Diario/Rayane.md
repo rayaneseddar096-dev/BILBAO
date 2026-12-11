@@ -1,3 +1,4 @@
+# Bitácora individual — Rayane (Cap de )
 ## 04/12/2026
 
 Objetivo del día: Mandar trabajo a los del grupo y ayudar si lo necesitan 
