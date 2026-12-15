@@ -5,8 +5,6 @@
 **Data de lliurament:** __/__/2026
 **Repositori:** _(enllaç al commit «Pràctica 6. DESPLEGAMENT DEL SERVEI DNS I RÈPLICA DE ZONES»)_
 
-> ⚠️ **Antes de entregar:** completar la tabla conjunta (3.3) con los datos de los otros grupos, poner la fecha y añadir las capturas en `img/`.
-
 ---
 
 ## Índice
