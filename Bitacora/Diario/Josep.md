@@ -14,3 +14,13 @@
 
 **Objetivos no conseguidos y motivos:**
 - Ninguno relevante; tarea liderada por el titular, pendiente de cerrar la verificación en el resto de equipos.
+
+
+## 11/12/2026
+
+**Tareas realizadas:**
+- He ayudado a Miguel Ángel a instalar y configurar BIND 9 en Ubuntu Server.
+- Hemos solucionado algunos errores en la configuración del DNS.
+- He hecho pruebas con `dig` y `nslookup` desde Linux.
+- He ayudado a crear la zona `pi.com` y su delegación en Windows Server.
+- Hemos comprobado que el DNS funciona correctamente y se replica en Oviedo.
